@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+airdraw_*.png
+.DS_Store
